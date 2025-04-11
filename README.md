@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@makerkit](https://github.com/makerkit) in [makerkit/nextjs-saas-starter-kit-lite](https://github.com/makerkit/nextjs-saas-starter-kit-lite).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 ![Makerkit - Next.js Supabase SaaS Starter Kit \[Lite version\]](apps/web/public/images/makerkit.webp)
 
 # NEW! Next.js Supabase SaaS Starter Kit (Lite)
